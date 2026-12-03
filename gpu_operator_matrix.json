@@ -639,17 +639,17 @@
         "release_tests": [
             {
                 "ocp_full_version": "4.21.44",
-                "gpu_operator_version": "1.4.1",
+                "gpu_operator_version": "1.5.1",
                 "test_status": "SUCCESS",
-                "prow_job_url": "https://gcsweb-ci.apps.ci.l2s4.p1.openshiftapps.com/gcs/test-platform-results-public/pr-logs/pull/rh-ecosystem-edge_amd-ci/271/pull-ci-rh-ecosystem-edge-amd-ci-main-4.21-stable-e2e-amd-ci-1-4-x/2128523240195231744",
-                "job_timestamp": "1796321168"
+                "prow_job_url": "https://gcsweb-ci.apps.ci.l2s4.p1.openshiftapps.com/gcs/test-platform-results-public/pr-logs/pull/rh-ecosystem-edge_amd-ci/279/pull-ci-rh-ecosystem-edge-amd-ci-main-4.21-stable-e2e-amd-ci-1-5-x/2128591387585679360",
+                "job_timestamp": "1796334506"
             },
             {
                 "ocp_full_version": "4.21.44",
-                "gpu_operator_version": "1.5.1",
+                "gpu_operator_version": "1.4.1",
                 "test_status": "SUCCESS",
-                "prow_job_url": "https://gcsweb-ci.apps.ci.l2s4.p1.openshiftapps.com/gcs/test-platform-results-public/pr-logs/pull/rh-ecosystem-edge_amd-ci/271/pull-ci-rh-ecosystem-edge-amd-ci-main-4.21-stable-e2e-amd-ci-1-5-x/2128523240237174784",
-                "job_timestamp": "1796319648"
+                "prow_job_url": "https://gcsweb-ci.apps.ci.l2s4.p1.openshiftapps.com/gcs/test-platform-results-public/pr-logs/pull/rh-ecosystem-edge_amd-ci/279/pull-ci-rh-ecosystem-edge-amd-ci-main-4.21-stable-e2e-amd-ci-1-4-x/2128591387539542016",
+                "job_timestamp": "1796332832"
             },
             {
                 "ocp_full_version": "4.21.43",
