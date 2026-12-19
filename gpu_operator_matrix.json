@@ -1453,6 +1453,20 @@
         "notes": [],
         "release_tests": [
             {
+                "ocp_full_version": "4.19.61",
+                "gpu_operator_version": "1.4.1",
+                "test_status": "SUCCESS",
+                "prow_job_url": "https://gcsweb-ci.apps.ci.l2s4.p1.openshiftapps.com/gcs/test-platform-results-public/pr-logs/pull/rh-ecosystem-edge_amd-ci/299/pull-ci-rh-ecosystem-edge-amd-ci-main-4.19-stable-e2e-amd-ci-1-4-x/2134153624568205312",
+                "job_timestamp": "1797663058"
+            },
+            {
+                "ocp_full_version": "4.19.61",
+                "gpu_operator_version": "1.5.1",
+                "test_status": "SUCCESS",
+                "prow_job_url": "https://gcsweb-ci.apps.ci.l2s4.p1.openshiftapps.com/gcs/test-platform-results-public/pr-logs/pull/rh-ecosystem-edge_amd-ci/299/pull-ci-rh-ecosystem-edge-amd-ci-main-4.19-stable-e2e-amd-ci-1-5-x/2134153624597565440",
+                "job_timestamp": "1797661654"
+            },
+            {
                 "ocp_full_version": "4.19.60",
                 "gpu_operator_version": "1.4.1",
                 "test_status": "SUCCESS",
